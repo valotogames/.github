@@ -3,7 +3,7 @@
 
   <p><b>Independent game studio producing and publishing games built around immersion, while also developing middleware for Unreal Engine.</b></p>
   
-  <a href="https://valoto.games">🌐 valoto.games</a>
+  <a href="https://valoto.games">valoto.games</a>
   <br><br>
 
   <a href="https://store.steampowered.com/app/4798010/bRun/"><img src="https://img.shields.io/badge/Steam-536878?style=for-the-badge&logo=steam&logoColor=white" alt="On Steam"></a>
