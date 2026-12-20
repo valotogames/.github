@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>Valoto Games</h1>
+  <img width="2688" height="1512" alt="Gemini_Generated_Image_ed13dfee9994e269 (1)" src="https://github.com/user-attachments/assets/cfc7280b-7fd8-4c3d-81d2-513b636254c5" />
+
   <p><b>Independent game studio producing and publishing games built around immersion, while also developing middleware for Unreal Engine.</b></p>
   
   <a href="https://unreal-dualsense-pro.valoto.games">🌐 unreal-dualsense-pro.valoto.games</a>
@@ -9,4 +10,3 @@
   <a href="https://www.youtube.com/@rafaelvaloto26"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=YouTube&logoColor=white" alt="Watch YouTube"></a>
 </div>
 
----
