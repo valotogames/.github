@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Valoto Games</h1>
-  <p><b>High-performance C++ middleware for graphics engines.</b></p>
+  <p><b>Independent game studio producing and publishing games built around immersion, while also developing middleware for Unreal Engine.</b></p>
   
   <a href="https://unreal-dualsense-pro.valoto.games">🌐 unreal-dualsense-pro.valoto.games</a>
   <br><br>
@@ -10,13 +10,3 @@
 </div>
 
 ---
-
-## About 🎮
-
-Independent game studio producing and publishing games built around immersion, while also developing middleware for Unreal Engine.
-
-## 🤝 Join the Organization
-
-Gain access to private repositories, exclusive sample projects, and priority issue tracking. 
-
-👉 **[Request Access via Google Forms](https://forms.gle/QcXZkahVtJpeRSja8)**
