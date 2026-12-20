@@ -13,7 +13,7 @@
 
 ## About 🎮
 
-We develop high-performance middleware written in modern C++, bridging the gap between native system capabilities and graphics engines. Our libraries focus on delivering seamless, cross-platform experiences designed to push the boundaries of real-time rendering and gameplay immersion.
+Independent game studio producing and publishing games built around immersion, while also developing middleware for Unreal Engine.
 
 ## 🤝 Join the Organization
 
